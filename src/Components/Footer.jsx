@@ -21,7 +21,7 @@ function Footer() {
         {/* COLUMN 2 */}
         <div className="footer-column">
           <h4>Quick Links</h4>
-          <a href="#">Home</a>
+          <a href="#home">Home</a>
           <a href="#services">Services</a>
           <a href="#industries">Industries</a>
           <a href="#quote">Request Quote</a>
@@ -30,10 +30,10 @@ function Footer() {
         {/* COLUMN 3 */}
         <div className="footer-column">
           <h4>Services</h4>
-          <a href="#">Industrial Security</a>
-          <a href="#">Corporate Security</a>
-          <a href="#">Campus Security</a>
-          <a href="#">Hotel Security</a>
+          <a href="#services">Industrial Security</a>
+          <a href="#services">Corporate Security</a>
+          <a href="#services">Campus Security</a>
+          <a href="#services">Hotel Security</a>
         </div>
 
         {/* COLUMN 4 */}

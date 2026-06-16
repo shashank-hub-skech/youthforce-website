@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Hotel security placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)" rx="28"/>
+  <rect x="98" y="110" width="444" height="200" rx="24" fill="#111827" stroke="#c084fc" stroke-width="3"/>
+  <rect x="146" y="158" width="110" height="90" rx="16" fill="#7c3aed" fill-opacity="0.35"/>
+  <rect x="294" y="146" width="178" height="112" rx="18" fill="#4c1d95"/>
+  <rect x="326" y="180" width="112" height="14" rx="7" fill="#ede9fe" fill-opacity="0.92"/>
+  <rect x="326" y="210" width="84" height="14" rx="7" fill="#ede9fe" fill-opacity="0.6"/>
+  <circle cx="202" cy="204" r="24" fill="#ddd6fe" fill-opacity="0.2"/>
+  <text x="98" y="80" fill="#f5f3ff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Hotel Security</text>
+</svg>

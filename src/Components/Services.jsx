@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
 
-import industrial from "../assets/images/services/industrial.jpg";
-import corporate from "../assets/images/services/corporate.jpg";
-import campus from "../assets/images/services/campus.jpg";
-import hotel from "../assets/images/services/hotel.jpg";
-import residential from "../assets/images/services/residential.jpg";
-import event from "../assets/images/services/event.jpg";
-import vip from "../assets/images/services/vip.jpg";
-import female from "../assets/images/services/female.jpg";
+import industrial from "../assets/images/services/industrial.svg";
+import corporate from "../assets/images/services/corporate.svg";
+import campus from "../assets/images/services/campus.svg";
+import hotel from "../assets/images/services/hotel.svg";
+import residential from "../assets/images/services/residential.svg";
+import event from "../assets/images/services/event.svg";
+import vip from "../assets/images/services/vip.svg";
+import female from "../assets/images/services/female.svg";
 
 function Services() {
   const services = [

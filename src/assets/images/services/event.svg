@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Event security placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#431407"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)" rx="28"/>
+  <rect x="86" y="104" width="468" height="212" rx="24" fill="#451a03" stroke="#fb923c" stroke-width="3"/>
+  <rect x="146" y="152" width="160" height="116" rx="18" fill="#9a5b00" fill-opacity="0.28"/>
+  <circle cx="226" cy="210" r="36" fill="#fdba74" fill-opacity="0.22"/>
+  <rect x="342" y="150" width="150" height="20" rx="10" fill="#ffedd5" fill-opacity="0.9"/>
+  <rect x="342" y="188" width="110" height="16" rx="8" fill="#ffedd5" fill-opacity="0.65"/>
+  <rect x="342" y="220" width="126" height="16" rx="8" fill="#ffedd5" fill-opacity="0.45"/>
+  <text x="86" y="80" fill="#fff7ed" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Event Security</text>
+</svg>

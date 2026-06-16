@@ -1,12 +1,11 @@
-import CountUp from "react-countup";
 import { motion } from "framer-motion";
 
 function Stats() {
   const stats = [
-    { number: 1000, suffix: "+", label: "Security Personnel" },
-    { number: 70, suffix: "+", label: "Active Clients" },
-    { number: 20, suffix: "+", label: "Years Experience" },
-    { number: 110, suffix: "+", label: "Active Sites" },
+    { number: "20", suffix: "+", label: "Years of Excellence" },
+    { number: "1000", suffix: "+", label: "Security Personnel" },
+    { number: "70", suffix: "+", label: "Active Clients" },
+    { number: "110", suffix: "+", label: "Active Sites" },
   ];
 
   return (
@@ -22,7 +21,7 @@ function Stats() {
             viewport={{ once: true }}
           >
             <h2>
-              <CountUp end={item.number} duration={2.5} />
+              {item.number}
               {item.suffix}
             </h2>
             <p>{item.label}</p>

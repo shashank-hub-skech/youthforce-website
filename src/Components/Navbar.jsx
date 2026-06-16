@@ -1,5 +1,5 @@
 import logo from "../assets/images/youthforce-logo.png";
-import { FaWhatsapp, FaPhoneAlt } from "react-icons/fa";
+import { FaPhoneAlt } from "react-icons/fa";
 
 function Navbar() {
   return (
@@ -11,7 +11,7 @@ function Navbar() {
 
       {/* CENTER */}
       <div className="nav-center">
-        <a href="#">Home</a>
+        <a href="#home">Home</a>
         <a href="#services">Services</a>
         <a href="#industries">Industries</a>
         <a href="#about">About</a>
@@ -20,17 +20,7 @@ function Navbar() {
 
       {/* RIGHT */}
       <div className="nav-right">
-        <a
-          href="https://wa.me/919422313968"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="whatsapp-btn"
-        >
-          <FaWhatsapp />
-          WhatsApp
-        </a>
-
-        <a href="tel:+919876543210" className="call-btn">
+        <a href="tel:+919422313968" className="call-btn">
           <FaPhoneAlt />
           Call Now
         </a>

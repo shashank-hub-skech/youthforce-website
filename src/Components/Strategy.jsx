@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import strategyImage from "../assets/images/strategy-security.jpg";
+import strategyImage from "../assets/images/strategy-security.svg";
 
 function Strategy() {
   return (

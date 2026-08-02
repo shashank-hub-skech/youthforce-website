@@ -4,14 +4,14 @@ import Navbar from "./Components/Navbar";
 import Hero from "./Components/Hero";
 import Stats from "./Components/Stats";
 import Strategy from "./Components/Strategy";
-import Services from "./Components/Services";
 import WhoWeAre from "./Components/WhoWeAre";
-import Industries from "./Components/Industries";
+import ServicesWeOffer from "./Components/ServicesWeOffer";
 import Compliance from "./Components/Compliance";
-// import Gallery from "./Components/Gallery";
+import Gallery from "./Components/Gallery";
 import Testimonials from "./Components/Testimonials";
 import Process from "./Components/Process";
 import Contact from "./Components/Contact";
+import Career from "./Components/Career";
 import Footer from "./Components/Footer";
 import WhatsAppFloat from "./Components/WhatsAppFloat";
 
@@ -23,12 +23,12 @@ function App() {
       <Stats />
       <WhoWeAre />
       <Strategy />
-      <Services />
-      <Industries />
+      <ServicesWeOffer />
       <Compliance />
-      {/* <Gallery />*/}
+      <Gallery />
       <Testimonials />
       <Process />
+      <Career />
       <Contact />
       <WhatsAppFloat />
       <Footer />
